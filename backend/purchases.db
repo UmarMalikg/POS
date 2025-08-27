@@ -1,0 +1,3 @@
+{"supplierName":"","supplierPhone":"","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1},{"itemCode":"123321","name":"Helmet","price":300,"quantity":1}],"totalAmount":423,"createdAt":{"$$date":1756232775269},"_id":"fDn0jsuvrdYYIRHE"}
+{"supplierName":"Salamat","supplierPhone":"78458547","items":[{"itemCode":"121212","name":"jordan2","price":120,"quantity":10},{"itemCode":"1342341234134","name":"jordan2","price":1200,"quantity":10}],"totalAmount":13200,"createdAt":{"$$date":1756027412989},"_id":"i4A5fvv2Al1bn4FF"}
+{"supplierName":"","supplierPhone":"","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1}],"totalAmount":123,"createdAt":{"$$date":1756239176139},"_id":"cQMdvO6apiKO6g66"}

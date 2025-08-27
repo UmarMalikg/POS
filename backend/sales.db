@@ -1,0 +1,8 @@
+{"customerName":"","customerPhone":"46464646464","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1}],"totalAmount":123,"createdAt":{"$$date":1756239436797},"_id":"Gx3oNAHl0mubbo9V"}
+{"customerName":"","customerPhone":"","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1}],"totalAmount":123,"createdAt":{"$$date":1756239445546},"_id":"VWPQsMSBQtOpwk7p"}
+{"customerName":"","customerPhone":"","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1}],"totalAmount":123,"createdAt":{"$$date":1756239577968},"_id":"jUwRORIHM21LLaRX"}
+{"$$deleted":true,"_id":"jUwRORIHM21LLaRX"}
+{"$$deleted":true,"_id":"VWPQsMSBQtOpwk7p"}
+{"$$deleted":true,"_id":"Gx3oNAHl0mubbo9V"}
+{"customerName":"","customerPhone":"","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1}],"totalAmount":123,"createdAt":{"$$date":1756239645680},"_id":"uHG3FTpdb7tCjNVU"}
+{"customerName":"Umar","customerPhone":"415263987","items":[{"itemCode":"121212","name":"jordan2","price":123,"quantity":1}],"totalAmount":123,"createdAt":{"$$date":1756239709669},"_id":"KqICGN1xhwrU1tJi"}
