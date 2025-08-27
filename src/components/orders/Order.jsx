@@ -38,7 +38,9 @@ const Order = () => {
 
         if (existingIndex !== -1) {
           const updatedItems = [...prevItems];
-          updatedItems[existingIndex].purchaseQuantity += 1;
+          const existingItem = { ...updatedItems[existingIndex] }; // clone the item object
+          existingItem.purchaseQuantity += 1;
+          updatedItems[existingIndex] = existingItem; // replace with cloned and updated object
           return updatedItems;
         } else {
           return [

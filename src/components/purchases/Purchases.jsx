@@ -115,6 +115,12 @@ const Purchase = () => {
             type="text"
             value={itemCode}
             onChange={(e) => setItemCode(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") {
+                e.preventDefault();
+                setItem();
+              }
+            }}
             name="code"
             placeholder="Item Code"
           />
